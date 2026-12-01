@@ -1,0 +1,28 @@
+{
+  "format": "cansat-module-lab-records",
+  "records": [
+    {
+      "attachments": [
+        {
+          "bytes": 21,
+          "name": "synthetic.csv",
+          "sha256": "802e8526cf94376af42c158c120904728fbbb49a8a842f31bc62c0acb556a15a"
+        }
+      ],
+      "code_version": "",
+      "created_at": "2026-12-01T11:28:00+09:00",
+      "expected": "",
+      "id": "5d4f03cf168c40caa2b7f031f4cb8626",
+      "metrics": {},
+      "mode": "仮想参考モデル",
+      "module": "着地検知",
+      "notes": "",
+      "observed": "",
+      "project_id": "5f934bb0643844869471e519d4cc5605",
+      "scenario": "Synthetic GitHub sync test",
+      "status": "未判定",
+      "tester": ""
+    }
+  ],
+  "version": 1
+}
